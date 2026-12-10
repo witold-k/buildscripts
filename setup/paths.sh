@@ -1,12 +1,12 @@
-alias codex="cd $HOME/svn/development/other/devcontainer && just codex-gpu ~/codex-workspace/"
-alias opencode="cd $HOME/svn/development/other/devcontainer && just opencode-gpu ~/codex-workspace/"
+alias codex="cd $HOME/svn/development/other/devcontainer && just codex-gpu /data/codex-workspace/"
+alias opencode="cd $HOME/svn/development/other/devcontainer && just opencode-gpu /data/codex-workspace/"
 
 alias standby="xset dpms force standby"
 alias suspend="loginctl lock-session; systemctl suspend"
 alias rcp="rsync -r --info=progress2"
 alias rcptree="rsync -a --include='*/' --exclude='*'"
 alias mosh='mosh --no-init'
-alias wezterm='flatpak run org.wezfurlong.wezterm'
+# alias wezterm='flatpak run org.wezfurlong.wezterm'
 
 alias fs.media="sshfs media@naspi:/media/ $HOME/mnt/media/"
 alias fs.alarm="sshfs mpd@naspi: $HOME/mnt/alarm/"
