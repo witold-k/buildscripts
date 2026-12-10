@@ -37,6 +37,7 @@ my_dirs=(
     "$HOME/bin"
     "$HOME/.local/bin"
     "$HOME/.cargo/bin"
+    "$HOME/.pixi/bin"
     "$HOME/streams"
     "$HOME/svn/buildscripts/lua/bin"
     "$HOME/svn/buildscripts/python/bin"
