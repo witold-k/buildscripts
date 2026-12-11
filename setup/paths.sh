@@ -1,5 +1,5 @@
-alias codex="cd $HOME/svn/development/other/devcontainer && just codex-gpu /data/codex-workspace /opt/compiler"
-alias opencode="cd $HOME/svn/development/other/devcontainer && just opencode-gpu /data/codex-workspace /opt/compiler"
+alias codex="cd $HOME/svn/development/other/devcontainer && just codex-gpu /data/codex-workspace /opt/compiler /nix"
+alias opencode="cd $HOME/svn/development/other/devcontainer && just opencode-gpu /data/codex-workspace /opt/compiler /nix"
 
 alias standby="xset dpms force standby"
 alias suspend="loginctl lock-session; systemctl suspend"
